@@ -1,0 +1,27 @@
+body { 
+    color: rgb(155, 33, 50);
+    font-family: Arial, sans-serif; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    background: #fde5f4; }
+
+#dashboard {
+    display: flex; 
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.card {
+    background: rgb(253, 212, 237);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    width: 150px;
+    border: 2px solid #e2a4c8;
+}
+
+.alerta-critico {
+    background-color: rgb(243, 184, 220); 
+    border: 3px solid #df85b9; 
+}
